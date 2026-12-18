@@ -100,8 +100,8 @@ void print_summary(const ScanResult *res, const char *root, int apply)
 
     setup_colors();
 
-    printf("\n%s%-12s %-9s %-11s %-12s %-6s %-6s %s%s\n", BLD,
-           "CATEGORY", "SIZE", "AGE", "PERMISSION", "", "", "FILE", RST);
+    printf("\n%s%-12s %-9s %-11s %-14s%s%s\n", BLD,
+           "CATEGORY", "SIZE", "AGE", "PERMISSION", "FILE", RST);
     printf("-------------------------------------------------------------------------------\n");
     for (int i = 0; i < res->nfiles; i++) {
         const FileInfo *f = &res->files[i];

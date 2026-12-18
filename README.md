@@ -84,8 +84,8 @@ bash tests/run_tests.sh
 ```
 
 Builds the program, creates sample files with wrong permissions, runs 12 test cases
-(49 checks, including edge cases: missing folder, file instead of folder, duplicate
-names, names with spaces and commas, hidden files, symlinks, empty folder, running
+(48 checks, including edge cases: missing folder, file instead of folder, duplicate
+names, names with spaces and commas, hidden files, empty folder, running
 twice) and prints PASS/FAIL for each.
 
 ## Project structure
@@ -99,7 +99,7 @@ src/actions.c     moving files (link/unlink) and chmod
 src/report.c      terminal output, log (open/write), CSV, security report
 tests/run_tests.sh   automatic test cases
 tests/make_demo.sh   creates demo data for the live demo
-docs/             design document and project report
+docs/             design document, project report, diagrams, output figures
 ```
 
 ## OS concepts used

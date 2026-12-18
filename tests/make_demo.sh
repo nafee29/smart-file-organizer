@@ -19,7 +19,6 @@ make_sandbox() {           # build a fresh folder of sample files
     echo "comma"            > "$BOX/my file, v2.txt"
     echo "hidden"           > "$BOX/.hidden.txt"
     cp /bin/ls "$BOX/tool"
-    ln -s notes.txt "$BOX/link_to_notes"
     head -c 2000000 /dev/zero > "$BOX/big.iso"     # about 2 MB -> medium
     touch -d "40 days ago" "$BOX/work/report.pdf"  # old file
     touch -d "10 days ago" "$BOX/photo.JPG"        # this month

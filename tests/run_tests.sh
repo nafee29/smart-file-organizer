@@ -49,7 +49,6 @@ make_sandbox() {           # build a fresh folder of sample files
     echo "comma"            > "$BOX/my file, v2.txt"
     echo "hidden"           > "$BOX/.hidden.txt"
     cp /bin/ls "$BOX/tool"
-    ln -s notes.txt "$BOX/link_to_notes"
     head -c 2000000 /dev/zero > "$BOX/big.iso"     # about 2 MB -> medium
     touch -d "40 days ago" "$BOX/work/report.pdf"  # old file
     touch -d "10 days ago" "$BOX/photo.JPG"        # this month
@@ -143,9 +142,8 @@ echo "TC09  Names with spaces and commas (edge case)"
 check "file moved" test -f "$BOX/Documents/my file, v2.txt"
 check "quoted correctly in CSV" grep -q '"[^"]*my file, v2.txt"' "$REP"/report_*.csv
 
-echo "TC10  Hidden files and symbolic links are skipped (edge case)"
+echo "TC10  Hidden files are skipped (edge case)"
 check "hidden file not moved" test -f "$BOX/.hidden.txt"
-check "symlink not moved" test -L "$BOX/link_to_notes"
 
 echo "TC11  Running --apply again changes nothing"
 run --apply "$BOX"

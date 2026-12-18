@@ -9,7 +9,7 @@ CSC322 Operating Systems, Project #2 (COMSATS University Islamabad)
 
 Class: BCS-5B
 
-A command-line tool written in C for Ubuntu Linux. It scans a directory tree, sorts
+A command-line tool written in C for Kali Linux (any Debian/Ubuntu-based Linux works). It scans a directory tree, sorts
 every file by **type, size and age**, moves files into category folders, applies the
 correct **permission profile** to each file, and produces a **security report** of
 world-writable files and folders.
@@ -42,13 +42,16 @@ world-writable files and folders.
 
 ## Build
 
-You only need `gcc` (Lab 6 / Lab 10 of the lab manual):
+You only need `gcc` (already installed on Kali Linux):
 
 ```bash
 gcc -Wall -o organizer src/*.c
 ```
 
 If `gcc` is missing: `sudo apt install gcc`
+
+Tested on Kali Linux 2026.2 (64-bit, VirtualBox) with gcc 15.2: all 48 test checks pass.
+Screenshots from that run are in `docs/screenshots/`.
 
 ## Usage
 

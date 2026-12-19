@@ -1,14 +1,5 @@
 # Smart File Organizer with Permission Auditing
 
-CSC322 Operating Systems, Project #2 (COMSATS University Islamabad)
-
-| Name | Registration No. |
-|------|------------------|
-| M. Nafay Anjum | FA24-BCS-078 |
-| Sidra Tul Muntaha | FA24-BCS-097 |
-
-Class: BCS-5B
-
 A command-line tool written in C for Kali Linux (any Debian/Ubuntu-based Linux works). It scans a directory tree, sorts
 every file by **type, size and age**, moves files into category folders, applies the
 correct **permission profile** to each file, and produces a **security report** of

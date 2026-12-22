@@ -63,7 +63,9 @@ void plan_actions(ScanResult *res, const char *root)
 }
 
 /* Move a file. The lab way is link() then unlink(); if the file
- * system does not support hard links, fall back to rename(). */
+ * system does not support hard links (EPERM/ENOTSUP, e.g. a VirtualBox
+ * shared folder), fall back to rename(). Neither link() nor rename() can
+ * cross file systems, but every move stays inside the target folder. */
 static int move_file(const char *from, const char *to)
 {
     if (link(from, to) == 0) {
@@ -73,7 +75,7 @@ static int move_file(const char *from, const char *to)
         }
         return 0;
     }
-    if (errno == EXDEV || errno == EPERM || errno == ENOTSUP)
+    if (errno == EPERM || errno == ENOTSUP)
         return rename(from, to);
     return -1;
 }

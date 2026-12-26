@@ -102,3 +102,10 @@ File system traversal, inodes and file metadata (`stat`), file permission bits a
 octal modes (Lab 3), low-level file I/O system calls (`open`, `read`, `write`,
 `close`, `link`, `unlink`, `mkdir`, `chmod`, `access`), error handling with `perror`,
 and shell scripting for testing (Labs 11–14).
+
+## Contributors
+
+| | Name | GitHub |
+| --- | --- | --- |
+| <img src="https://github.com/nafee29.png?size=80" width="40" alt=""> | Nafay Anjum | [@nafee29](https://github.com/nafee29) |
+| <img src="https://github.com/sidra-16.png?size=80" width="40" alt=""> | Sidra Tul Muntaha | [@sidra-16](https://github.com/sidra-16) |
